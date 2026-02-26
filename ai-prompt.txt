@@ -1,0 +1,1 @@
+Fix layout issues in this pricing card HTML/CSS. Improve spacing, alignment, responsiveness, and button styling. Refactor it into a reusable pricing card component. Use clean, modern CSS and make it centered on the page.
