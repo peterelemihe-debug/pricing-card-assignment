@@ -1,1 +1,5 @@
-Fix layout issues in this pricing card HTML/CSS. Improve spacing, alignment, responsiveness, and button styling. Refactor it into a reusable pricing card component. Use clean, modern CSS and make it centered on the page.
+Fix layout issues in this pricing card HTML/CSS. 
+Correct any HTML or CSS errors. 
+Make the buttons responsive and improve hover effects. 
+Refactor the layout into a reusable pricing card component structure. 
+Ensure the design is clean, centered, and responsive.
